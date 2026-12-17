@@ -1,5 +1,5 @@
 ﻿param([string]$Process = 'dirtrally2', [string]$Folder, [string]$Launch = 'steam://rungameid/690790', [int]$WaitSeconds = 600, [int]$SettleSeconds = 30, [int]$GoneSeconds = 5, [string]$Language = (Get-UICulture).Name)
-$version = '0.1.0'
+$version = '1.0.0'
 $texts = if ($Language -like 'ja*') {
   @{
     NoConfig = 'DiRT Rally 2.0 の設定ファイルがありません。ゲームを一度起動してから、もう一度試してください。'
